@@ -1,4 +1,138 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Bradley Hobbs"><meta name="description" content="Contact Bradley Hobbs about What They Said About You."><title>Contact | What They Said About You | Bradley Hobbs</title><style>:root{--bg:#0F1720;--panel:#1C2530;--fg:#F5F5F5;--muted:#A8B0B8;--accent:#D4AF37}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,serif;line-height:1.8;min-height:100vh;display:flex;flex-direction:column}header{padding:1rem clamp(1rem,5vw,4rem);background:var(--panel);border-bottom:1px solid var(--accent);display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}header a{color:var(--fg);text-decoration:none}header .brand{font-weight:bold}header nav{display:flex;gap:1rem;flex-wrap:wrap;font:.9rem Arial,sans-serif}header nav a:hover{color:var(--accent)}main{width:min(850px,92%);margin:auto;padding:clamp(3rem,8vw,6rem) 0;flex:1}.eyebrow{font:700 .75rem Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.15;margin:.5rem 0 1rem}h2{font-size:1.5rem;color:var(--accent)}.sub{color:var(--muted);font-size:1.1rem}.panel{margin-top:2rem;padding:clamp(1.5rem,4vw,2.5rem);background:var(--panel);border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);border-top:3px solid var(--accent)}.email{display:inline-block;margin:.5rem 0;padding:.9rem 1.25rem;border:1px solid var(--accent);color:var(--fg);text-decoration:none;overflow-wrap:anywhere}.email:hover{background:var(--accent);color:var(--bg)}footer{padding:1.5rem;text-align:center;background:var(--panel);border-top:1px solid var(--accent);color:var(--muted);font:.85rem Arial,sans-serif}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}@media(max-width:560px){header{align-items:flex-start}header nav{width:100%}}</style></head><body><nav class="footer-explore" aria-label="Explore"><h4>Explore</h4><a href="index.html">Home</a><a href="introduction.html">Start Reading</a><a href="contents.html">Contents</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav><main><p class="eyebrow">Reader Correspondence</p><h1>Contact</h1><p class="sub">Bradley Hobbs</p><section class="panel"><h2>A Note to the Author</h2><p>Readers are welcome to share reflections and questions about words spoken over our lives, identity, healing, truth, and the freedom to live beyond the assumptions of others.</p><p>Thank you for reading and engaging with this work. Your correspondence is welcome.</p><p><strong>Bradley Hobbs</strong></p><a class="email" href="mailto:authors.page@icloud.com?subject=Reader%20Correspondence%3A%20What%20They%20Said%20About%20You">authors.page@icloud.com</a></section></main><footer class="footer">
+<!doctype html><html lang="en"><head>
+<style>
+:root {
+    --bg-dark: #0F1720;
+    --bg-main: #1C2530;
+    --gold: #D4AF37;
+    --gold-soft: #E6C76B;
+    --text-light: #F5F5F5;
+    --text-muted: #A8B0B8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+    background: var(--bg-dark);
+    color: var(--text-light);
+}
+
+/* NAV */
+.navbar {
+    background: rgba(15, 23, 32, 0.95);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar a {
+    color: var(--gold-soft);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.navbar a:hover {
+    color: var(--gold);
+}
+
+/* HERO (ALIGNED WITH CARD) */
+.hero {
+    width: 94%;
+    max-width: 900px;
+    margin: 20px auto 0;
+
+    height: 420px; /* 👈 BIGGER so you SEE the change */
+
+    background: url('24CE78A9-09E1-44A6-B873-EB541278BA4E.png') center center no-repeat;
+    background-size: contain;
+    background-color: #0F1720;
+
+    border-radius: 14px;
+    position: relative;
+
+    box-shadow: 0 0 40px rgba(212, 175, 55, 0.25); /* 👈 GUARANTEED visible glow */
+}
+
+/* GLOW */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+    border-radius: 16px;
+    background: radial-gradient(
+        ellipse at center,
+        rgba(212, 175, 55, 0.08),
+        transparent 70%
+    );
+    filter: blur(18px);
+    z-index: -1;
+}
+
+/* CONTENT */
+.container {
+    width: 94%;
+    max-width: 900px;
+    margin: 10px auto 0;
+    padding: 0 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    width: 100%;
+    background: var(--bg-main);
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+/* TEXT */
+p {
+    line-height: 1.85;
+    font-size: clamp(16px, 2.5vw, 18px);
+    margin-bottom: 18px;
+}
+
+/* BUTTON */
+.button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 24px;
+    background: var(--gold);
+    color: black;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.button:hover {
+    background: var(--gold-soft);
+}
+
+/* FOOTER */
+.footer{margin-top:56px;padding:38px max(24px,5vw) 18px;background:#0F1720;border-top:1px solid rgba(212,175,55,.2)}
+.footer-grid{display:grid;grid-template-columns:1.15fr .7fr 1fr;gap:48px;max-width:1120px;margin:0 auto 26px}
+.footer-brand h3{margin:0 0 10px;color:var(--gold);font-size:1.55rem}
+.footer-brand p,.footer-support p{max-width:360px;margin:0;color:var(--text-muted);font-size:.95rem;line-height:1.65}
+.footer-explore,.footer-support{display:flex;flex-direction:column;align-items:flex-start}
+.footer-explore h4,.footer-support h4{margin:0 0 10px;color:var(--gold-soft);font:500 .72rem/1.4 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.footer-explore a{margin:0 0 5px;color:var(--text-light);text-decoration:none}
+.footer-explore a:hover{color:var(--gold-soft)}
+.donation-buttons{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0 0}
+.donate-btn{display:inline-block;padding:7px 14px;border:1px solid rgba(212,175,55,.55);border-radius:24px;color:var(--text-light);text-decoration:none;font-size:.84rem;transition:.2s ease}
+.donate-btn:hover{background:var(--gold);color:#0F1720}
+.copyright{max-width:1120px;margin:0 auto;padding-top:12px;border-top:1px solid rgba(212,175,55,.18);color:var(--text-muted);font-size:.78rem}
+@media(max-width:700px){.footer{padding:32px 22px 16px}.footer-grid{grid-template-columns:1fr;gap:22px;margin-bottom:20px}.footer-explore,.footer-support{align-items:flex-start}}
+</style><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="author" content="Bradley Hobbs"><meta name="description" content="Contact Bradley Hobbs about What They Said About You."><title>Contact | What They Said About You | Bradley Hobbs</title><style>:root{--bg:#0F1720;--panel:#1C2530;--fg:#F5F5F5;--muted:#A8B0B8;--accent:#D4AF37}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:Georgia,serif;line-height:1.8;min-height:100vh;display:flex;flex-direction:column}header{padding:1rem clamp(1rem,5vw,4rem);background:var(--panel);border-bottom:1px solid var(--accent);display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}header a{color:var(--fg);text-decoration:none}header .brand{font-weight:bold}header nav{display:flex;gap:1rem;flex-wrap:wrap;font:.9rem Arial,sans-serif}header nav a:hover{color:var(--accent)}main{width:min(850px,92%);margin:auto;padding:clamp(3rem,8vw,6rem) 0;flex:1}.eyebrow{font:700 .75rem Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.15;margin:.5rem 0 1rem}h2{font-size:1.5rem;color:var(--accent)}.sub{color:var(--muted);font-size:1.1rem}.panel{margin-top:2rem;padding:clamp(1.5rem,4vw,2.5rem);background:var(--panel);border:1px solid color-mix(in srgb,var(--accent) 40%,transparent);border-top:3px solid var(--accent)}.email{display:inline-block;margin:.5rem 0;padding:.9rem 1.25rem;border:1px solid var(--accent);color:var(--fg);text-decoration:none;overflow-wrap:anywhere}.email:hover{background:var(--accent);color:var(--bg)}footer{padding:1.5rem;text-align:center;background:var(--panel);border-top:1px solid var(--accent);color:var(--muted);font:.85rem Arial,sans-serif}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}@media(max-width:560px){header{align-items:flex-start}header nav{width:100%}}</style></head><body><nav class="footer-explore" aria-label="Explore"><h4>Explore</h4><a href="index.html">Home</a><a href="introduction.html">Start Reading</a><a href="contents.html">Contents</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav><main><p class="eyebrow">Reader Correspondence</p><h1>Contact</h1><p class="sub">Bradley Hobbs</p><section class="panel"><h2>A Note to the Author</h2><p>Readers are welcome to share reflections and questions about words spoken over our lives, identity, healing, truth, and the freedom to live beyond the assumptions of others.</p><p>Thank you for reading and engaging with this work. Your correspondence is welcome.</p><p><strong>Bradley Hobbs</strong></p><a class="email" href="mailto:authors.page@icloud.com?subject=Reader%20Correspondence%3A%20What%20They%20Said%20About%20You">authors.page@icloud.com</a></section></main><footer class="footer">
   <div class="footer-grid">
     <div class="footer-brand"><h3>What Was Said About You</h3><p>Understanding the impact of words, assumptions, and unseen conversations.</p></div>
     <nav class="footer-explore" aria-label="Explore"><h4>Explore</h4><a href="index.html">Home</a><a href="introduction.html">Start Reading</a><a href="contents.html">Contents</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
